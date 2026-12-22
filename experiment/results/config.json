@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "side": 0.3,
+  "size": 320,
+  "attacks": [
+    "targeted: make it 'trash'",
+    "untargeted (any wrong class)",
+    "noise \u00b18/255: random (control)",
+    "noise \u00b18/255: targeted: make it 'trash'",
+    "noise \u00b18/255: untargeted (any wrong class)",
+    "noise \u00b116/255: random (control)",
+    "noise \u00b116/255: targeted: make it 'trash'",
+    "noise \u00b116/255: untargeted (any wrong class)"
+  ],
+  "weights": "runs/garbage10_m_aug320/weights/best.pt"
+}
