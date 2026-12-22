@@ -9,6 +9,7 @@ import gradio as gr
 import numpy as np
 
 from app import BIN_HINT, DEFAULT_WEIGHTS, ROOT, GarbageClassifier, build_ui
+from heatmap import COLOR_PHOTO, GRAY_PHOTO, NO_HEATMAP, compute_heat, show_heat
 from recycling_rules import NOT_SURE, decide
 
 
@@ -54,12 +55,12 @@ EMPTY_BOX = result_box("Add a photo to start", details="Your answer will appear 
 def make_answer(classifier):
     """Returns the function that runs when a visitor picks a photo."""
 
-    def answer(photo):
+    def answer(photo, display=GRAY_PHOTO):
         if photo is None:
-            return EMPTY_BOX, None
+            return EMPTY_BOX, None, None
         if photo.ndim == 2:  # black-and-white photo: the model expects 3 colour channels
             photo = np.stack([photo] * 3, -1)
-        scores = classifier(photo[..., :3])  # [..., :3] drops transparency
+        heat, view, scores = compute_heat(classifier, photo[..., :3])  # [..., :3] drops transparency
         decision, material, confidence = decide(scores)
         if decision == NOT_SURE:
             category = f"Best guess: {material.capitalize()}"
@@ -67,7 +68,7 @@ def make_answer(classifier):
         else:
             category = f"Category: {material.capitalize()}"
             details = BIN_HINT[material]
-        return result_box(decision, category, details, COLORS[decision]), scores
+        return result_box(decision, category, details, COLORS[decision]), scores, show_heat(view, heat, display)
 
     return answer
 
@@ -87,8 +88,20 @@ def build_website(weights=DEFAULT_WEIGHTS, max_file_size=None):
                     result = gr.HTML(EMPTY_BOX, elem_id="decision")
                     top3 = gr.Label(num_top_classes=3, elem_id="prediction", label="Check the AI's work: what it thinks it sees")
             gr.Examples(examples, photo, label="Or try an example")
+            with gr.Row():
+                with gr.Column():
+                    looked = gr.Image(label="Where the AI looked", height=360, interactive=False)
+                with gr.Column():
+                    display = gr.Radio([GRAY_PHOTO, COLOR_PHOTO, NO_HEATMAP], value=GRAY_PHOTO, label="How to show it")
+                    gr.Markdown(
+                        "**Red** areas mattered most for the answer. If the red is on the background or a sticker "
+                        "instead of your item, don't trust the answer.\n\n"
+                        "This shows *where* the AI looked, not whether it is right."
+                    )
             gr.Markdown("*The AI can be wrong, and recycling rules differ from place to place. When in doubt, check your local rules.*")
-            photo.change(answer, photo, [result, top3], api_name="recycle")
+            outputs = [result, top3, looked]
+            photo.change(answer, [photo, display], outputs, api_name="recycle")
+            display.change(answer, [photo, display], outputs, api_visibility="undocumented")
         with gr.Tab("🧪 Try to fool the AI"):
             build_ui(weights, max_file_size=max_file_size)  # adds itself to this tab
     return site

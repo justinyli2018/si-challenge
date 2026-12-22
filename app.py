@@ -27,6 +27,7 @@ from models.common import DetectMultiBackend  # noqa: E402
 from utils.augmentations import classify_transforms  # noqa: E402
 
 from defenses import FILTERS, apply_all, model_view  # noqa: E402
+from heatmap import COLOR_PHOTO, GRAY_PATCH, GRAY_PHOTO, NO_HEATMAP, compute_heat, show_heat  # noqa: E402
 
 DEFAULT_WEIGHTS = ROOT / "runs" / "garbage10_m_aug320" / "weights" / "best.pt"
 MODEL_LABELS = {  # friendly names for the dropdown; other runs show their folder name
@@ -211,7 +212,7 @@ def build_ui(default_weights, imgsz=None, clip_model=None, max_file_size=None):
         t = max(scores, key=scores.get)
         return t, scores[t]
 
-    def predict(img, model_label, attack=NO_ATTACK, side=0.3, cx=0.65, cy=0.65, use_clip=False, *fargs):
+    def predict(img, model_label, attack=NO_ATTACK, side=0.3, cx=0.65, cy=0.65, use_clip=False, display=GRAY_PHOTO, *fargs):
         if img is None:
             return None, "", None, None, None
         clf, clean, attacked = views(img, model_label, attack, side, cx, cy)
@@ -225,7 +226,12 @@ def build_ui(default_weights, imgsz=None, clip_model=None, max_file_size=None):
                 variants += [(f"{n} + processing", apply_all(im, settings)) for n, im in list(variants)]
             except Exception as e:  # e.g. the autoencoder has not been trained
                 note = f"\n\n❌ Processing failed, showing unprocessed results: {type(e).__name__}: {e}"
-        results = [(n, im, clf(im)) for n, im in variants]
+        results, pictures = [], []
+        patch_area = None if attacked is None else (attacked != clean).any(-1)  # the pixels the attack changed
+        for n, im in variants:
+            heat, _, scores = compute_heat(clf, im)
+            results.append((n, im, scores))
+            pictures.append(show_heat(im, heat, display, patch_area if n.startswith("Attacked") else None))
         ref, _ = top1(results[0][2])  # the answer on the untouched photo, used as the reference
         name, final, scores = results[-1]  # the image a deployed system would classify
         top, conf = top1(scores)
@@ -239,7 +245,7 @@ def build_ui(default_weights, imgsz=None, clip_model=None, max_file_size=None):
         msg += note
         table = [[n, t, f"{c:.1%}", f"{s[ref]:.1%}", "same" if t == ref else "CHANGED"]
                  for n, _, s in results for t, c in [top1(s)]]
-        gallery = [(im, f"{n}: {top1(s)[0]} {top1(s)[1]:.0%}") for n, im, s in results]
+        gallery = [(pic, f"{n}: {top1(s)[0]} {top1(s)[1]:.0%}") for pic, (n, _, s) in zip(pictures, results)]
         clip_scores = None
         if use_clip:
             from clip_check import verdict as clip_verdict
@@ -349,16 +355,20 @@ def build_ui(default_weights, imgsz=None, clip_model=None, max_file_size=None):
                     column_widths=["36%", "18%", "14%", "14%", "18%"], interactive=False,
                     label="Comparison. P(orig.) = probability of the original answer (the prediction on the untouched photo)",
                 )
+                display_rd = gr.Radio(
+                    [GRAY_PHOTO, GRAY_PATCH, COLOR_PHOTO, NO_HEATMAP], value=GRAY_PHOTO, label="How to show what the model saw",
+                    info="Red = mattered most for the answer. This only changes the picture, not what the model gets.",
+                )
                 gallery = gr.Gallery(label="What the model saw", columns=2, height="auto", object_fit="contain")
                 sweep_plot = gr.LinePlot(label="Parameter sweep")
                 sweep_table = gr.Dataframe(label="Sweep: prediction at each value", interactive=False)
         base = [inp, model_dd, patch_dd, side_sl, cx_sl, cy_sl]
-        ins = base + [clip_cb] + fctl
+        ins = base + [clip_cb, display_rd] + fctl
         outs = [label, verdict, gallery, clip_label, compare]
         btn.click(predict, ins, outs, api_name="predict")
         hidden = dict(api_visibility="undocumented")  # same function, so keep it out of the API docs
         inp.change(predict, ins, outs, **hidden)  # upload, paste, webcam or example click
-        for ctl in [model_dd, patch_dd, clip_cb] + toggles:
+        for ctl in [model_dd, patch_dd, clip_cb, display_rd] + toggles:
             ctl.change(predict, ins, outs, **hidden)
         for ctl in [side_sl, cx_sl, cy_sl] + sliders:
             ctl.release(predict, ins, outs, **hidden)
