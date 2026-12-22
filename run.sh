@@ -9,4 +9,4 @@ cd "$(dirname "$0")"
 ARGS=(); SETUP=()
 for a in "$@"; do if [ "$a" = "--cpu" ]; then SETUP+=(--cpu); else ARGS+=("$a"); fi; done
 [ -f .venv/.installed ] || ./setup.sh "${SETUP[@]}"
-exec .venv/bin/python -s app.py "${ARGS[@]}"
+exec .venv/bin/python -s website.py "${ARGS[@]}"

@@ -156,7 +156,9 @@ For a quick test of the whole pipeline, run `--epochs 1`, which takes about 30 s
 ## 5. Folder contents
 
 ```
-app.py                  web GUI (Gradio)
+website.py              the website: recycling assistant + the app.py tools in a second tab
+recycling_rules.py      confidence threshold and what to do with each material
+app.py                  classifier and attack/defense GUI (also runs on its own)
 defenses.py             input filters (blur, JPEG/WebP, FFT, smoothing, bit depth, autoencoder)
 clip_check.py           CLIP second opinion
 check_env.py            environment self-test

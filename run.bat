@@ -15,7 +15,7 @@ shift
 goto parse
 :done
 if not exist .venv\.installed (call setup.bat %SETUP% || goto fail)
-.venv\Scripts\python -s app.py %ARGS%
+.venv\Scripts\python -s website.py %ARGS%
 goto end
 :fail
 pause

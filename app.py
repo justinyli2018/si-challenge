@@ -292,7 +292,7 @@ def build_ui(default_weights, imgsz=None, clip_model=None, max_file_size=None):
             with gr.Column():
                 model_dd = gr.Dropdown(list(models), value=default_label, label="Model")
                 limit = f" (max {max_file_size})" if max_file_size else ""
-                inp = gr.Image(type="numpy", label=f"Garbage image{limit}", sources=["upload", "webcam", "clipboard"])
+                inp = gr.Image(type="numpy", height=360, label=f"Garbage image{limit}", sources=["upload", "webcam", "clipboard"])
                 btn = gr.Button("Classify", variant="primary")
                 clip_cb = gr.Checkbox(
                     False, label="Validate with CLIP (second opinion)",
