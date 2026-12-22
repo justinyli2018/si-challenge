@@ -1,0 +1,17 @@
+{
+  "cmd": "train",
+  "mode": "targeted",
+  "target": "trash",
+  "name": "to_trash",
+  "weights": "/media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/garbage10_m_aug320/weights/best.pt",
+  "epochs": 20,
+  "batch": 32,
+  "lr": 0.03,
+  "tv_mult": 2.5,
+  "side": [
+    0.25,
+    0.35
+  ],
+  "img_size": 320,
+  "best_val_score": 0.4338444173336029
+}

@@ -1,0 +1,33 @@
+loaded 8567 train / 1828 val images in 3s
+140k parameters
+epoch 1/30 loss 0.0950  val mse clean-in 0.00662 noisy-in 0.00660 (PSNR 21.8 dB)  22s
+epoch 2/30 loss 0.0319  val mse clean-in 0.00415 noisy-in 0.00421 (PSNR 23.8 dB)  41s
+epoch 3/30 loss 0.0257  val mse clean-in 0.00231 noisy-in 0.00254 (PSNR 25.9 dB)  65s
+epoch 4/30 loss 0.0196  val mse clean-in 0.00233 noisy-in 0.00233 (PSNR 26.3 dB)  91s
+epoch 5/30 loss 0.0172  val mse clean-in 0.00146 noisy-in 0.00165 (PSNR 27.8 dB)  118s
+epoch 6/30 loss 0.0155  val mse clean-in 0.00099 noisy-in 0.00105 (PSNR 29.8 dB)  144s
+epoch 7/30 loss 0.0134  val mse clean-in 0.00086 noisy-in 0.00090 (PSNR 30.5 dB)  182s
+epoch 8/30 loss 0.0130  val mse clean-in 0.00097 noisy-in 0.00099 (PSNR 30.0 dB)  209s
+epoch 9/30 loss 0.0130  val mse clean-in 0.00078 noisy-in 0.00082 (PSNR 30.9 dB)  235s
+epoch 10/30 loss 0.0115  val mse clean-in 0.00068 noisy-in 0.00072 (PSNR 31.4 dB)  262s
+epoch 11/30 loss 0.0110  val mse clean-in 0.00069 noisy-in 0.00072 (PSNR 31.4 dB)  289s
+epoch 12/30 loss 0.0106  val mse clean-in 0.00063 noisy-in 0.00068 (PSNR 31.7 dB)  316s
+epoch 13/30 loss 0.0103  val mse clean-in 0.00057 noisy-in 0.00062 (PSNR 32.1 dB)  343s
+epoch 14/30 loss 0.0100  val mse clean-in 0.00053 noisy-in 0.00058 (PSNR 32.4 dB)  370s
+epoch 15/30 loss 0.0094  val mse clean-in 0.00060 noisy-in 0.00065 (PSNR 31.9 dB)  397s
+epoch 16/30 loss 0.0092  val mse clean-in 0.00048 noisy-in 0.00053 (PSNR 32.7 dB)  424s
+epoch 17/30 loss 0.0087  val mse clean-in 0.00046 noisy-in 0.00051 (PSNR 32.9 dB)  451s
+epoch 18/30 loss 0.0084  val mse clean-in 0.00043 noisy-in 0.00049 (PSNR 33.1 dB)  479s
+epoch 19/30 loss 0.0080  val mse clean-in 0.00040 noisy-in 0.00046 (PSNR 33.4 dB)  506s
+epoch 20/30 loss 0.0081  val mse clean-in 0.00040 noisy-in 0.00046 (PSNR 33.4 dB)  533s
+epoch 21/30 loss 0.0077  val mse clean-in 0.00038 noisy-in 0.00043 (PSNR 33.7 dB)  561s
+epoch 22/30 loss 0.0075  val mse clean-in 0.00036 noisy-in 0.00042 (PSNR 33.8 dB)  588s
+epoch 23/30 loss 0.0075  val mse clean-in 0.00035 noisy-in 0.00042 (PSNR 33.8 dB)  616s
+epoch 24/30 loss 0.0074  val mse clean-in 0.00034 noisy-in 0.00040 (PSNR 34.0 dB)  644s
+epoch 25/30 loss 0.0072  val mse clean-in 0.00034 noisy-in 0.00040 (PSNR 34.0 dB)  671s
+epoch 26/30 loss 0.0072  val mse clean-in 0.00033 noisy-in 0.00039 (PSNR 34.1 dB)  699s
+epoch 27/30 loss 0.0071  val mse clean-in 0.00033 noisy-in 0.00039 (PSNR 34.1 dB)  727s
+epoch 28/30 loss 0.0071  val mse clean-in 0.00033 noisy-in 0.00039 (PSNR 34.1 dB)  755s
+epoch 29/30 loss 0.0070  val mse clean-in 0.00033 noisy-in 0.00039 (PSNR 34.1 dB)  783s
+epoch 30/30 loss 0.0070  val mse clean-in 0.00033 noisy-in 0.00039 (PSNR 34.1 dB)  811s
+saved /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/autoencoder/ae.pt (rows: clean / noisy / rebuilt in examples.jpg)

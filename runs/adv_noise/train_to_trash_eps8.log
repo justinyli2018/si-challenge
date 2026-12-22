@@ -1,0 +1,15 @@
+Fusing layers... 
+Model summary: 95 layers, 11,679,002 parameters, 0 gradients, 30.6 GFLOPs
+Model /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/garbage10_m_aug320/weights/best.pt (320px); mode=targeted target=trash eps=8/255
+Loaded 8567 train / 1828 val images in 5s
+{"epoch": 1, "attack_loss": 0.8189, "accuracy": 0.1357, "fooled_of_clean_correct": 0.8614, "predicted_target": 0.8893}
+{"epoch": 2, "attack_loss": 0.2685, "accuracy": 0.116, "fooled_of_clean_correct": 0.8819, "predicted_target": 0.9143}
+{"epoch": 3, "attack_loss": 0.2069, "accuracy": 0.1056, "fooled_of_clean_correct": 0.8927, "predicted_target": 0.9245}
+{"epoch": 4, "attack_loss": 0.1743, "accuracy": 0.0968, "fooled_of_clean_correct": 0.9018, "predicted_target": 0.9353}
+{"epoch": 5, "attack_loss": 0.1552, "accuracy": 0.0892, "fooled_of_clean_correct": 0.9097, "predicted_target": 0.9432}
+{"epoch": 6, "attack_loss": 0.1411, "accuracy": 0.0853, "fooled_of_clean_correct": 0.9137, "predicted_target": 0.9472}
+{"epoch": 7, "attack_loss": 0.1332, "accuracy": 0.0842, "fooled_of_clean_correct": 0.9148, "predicted_target": 0.9489}
+{"epoch": 8, "attack_loss": 0.1247, "accuracy": 0.0826, "fooled_of_clean_correct": 0.9165, "predicted_target": 0.9512}
+{"epoch": 9, "attack_loss": 0.1215, "accuracy": 0.081, "fooled_of_clean_correct": 0.9182, "predicted_target": 0.9529}
+{"epoch": 10, "attack_loss": 0.1167, "accuracy": 0.0804, "fooled_of_clean_correct": 0.9188, "predicted_target": 0.9534}
+Done in 5.4 min. Best val score 0.953; noise saved to /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/adv_noise/to_trash_eps8/noise.png

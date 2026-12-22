@@ -1,0 +1,26 @@
+# Python packages for the garbage classifier: web GUI + adversarial attack training.
+# Tested with Python 3.10 and the versions in brackets.
+# Install PyTorch FIRST if you want a specific CUDA / CPU build (see README.md), then:  pip install -r requirements.txt
+
+# --- deep learning (GUI, attack training, autoencoder) -------------------------------
+torch>=2.0               # [2.6.0+cu124]
+torchvision>=0.15        # [0.21.0+cu124]
+
+# --- YOLOv5 code (yolov5/) ------------------------------------------------------------
+ultralytics>=8.4.233     # [8.4.239] helper functions the YOLOv5 repo imports
+opencv-python>=4.6       # [5.1]   image reading, filters, JPEG/WebP
+numpy>=1.23,<3           # [2.2.6]
+pillow>=10               # [12.3]  image I/O
+pyyaml>=5.3              # opt.yaml / config files
+requests>=2.32
+psutil
+scipy>=1.4
+pandas>=1.1              # [2.3.3] GUI tables, sweep plot
+matplotlib>=3.3          # [3.10]  plots (evaluate.py confusion matrix, example grids)
+seaborn>=0.11
+
+# --- web GUI --------------------------------------------------------------------------
+gradio>=5,<7             # [6.33]
+
+# --- CLIP second opinion (GUI checkbox + clip_check.py; weights ~1.7 GB download on first use)
+transformers>=4.40       # [5.20.2]

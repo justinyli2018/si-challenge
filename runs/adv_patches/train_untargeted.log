@@ -1,0 +1,26 @@
+Fusing layers... 
+Model summary: 95 layers, 11,679,002 parameters, 0 gradients, 30.6 GFLOPs
+Model /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/garbage10_m_aug320/weights/best.pt (320px, classes ['battery', 'biological', 'cardboard', 'clothes', 'glass', 'metal', 'paper', 'plastic', 'shoes', 'trash']); mode=untargeted target=-
+Loaded 8567 train / 1828 val images in 2s
+{"epoch": 1, "attack_loss": 1.7011, "lr": 0.03, "accuracy": 0.7538, "fooled_of_clean_correct": 0.2209}
+{"epoch": 2, "attack_loss": 1.1763, "lr": 0.03, "accuracy": 0.6389, "fooled_of_clean_correct": 0.3401}
+{"epoch": 3, "attack_loss": 1.0942, "lr": 0.03, "accuracy": 0.6001, "fooled_of_clean_correct": 0.3805}
+{"epoch": 4, "attack_loss": 1.0669, "lr": 0.03, "accuracy": 0.581, "fooled_of_clean_correct": 0.4003}
+{"epoch": 5, "attack_loss": 1.0543, "lr": 0.03, "accuracy": 0.5782, "fooled_of_clean_correct": 0.4032}
+{"epoch": 6, "attack_loss": 1.0469, "lr": 0.03, "accuracy": 0.5662, "fooled_of_clean_correct": 0.4157}
+{"epoch": 7, "attack_loss": 1.0413, "lr": 0.03, "accuracy": 0.5624, "fooled_of_clean_correct": 0.4196}
+{"epoch": 8, "attack_loss": 1.0366, "lr": 0.03, "accuracy": 0.5498, "fooled_of_clean_correct": 0.4327}
+{"epoch": 9, "attack_loss": 1.0324, "lr": 0.03, "accuracy": 0.5421, "fooled_of_clean_correct": 0.4407}
+{"epoch": 10, "attack_loss": 1.0308, "lr": 0.03, "accuracy": 0.5481, "fooled_of_clean_correct": 0.4344}
+{"epoch": 11, "attack_loss": 1.0294, "lr": 0.03, "accuracy": 0.5438, "fooled_of_clean_correct": 0.439}
+{"epoch": 12, "attack_loss": 1.0256, "lr": 0.03, "accuracy": 0.5421, "fooled_of_clean_correct": 0.4407}
+{"epoch": 13, "attack_loss": 1.0255, "lr": 0.03, "accuracy": 0.5421, "fooled_of_clean_correct": 0.4407}
+{"epoch": 14, "attack_loss": 1.0222, "lr": 0.03, "accuracy": 0.5377, "fooled_of_clean_correct": 0.4452}
+{"epoch": 15, "attack_loss": 1.0195, "lr": 0.03, "accuracy": 0.5388, "fooled_of_clean_correct": 0.4441}
+{"epoch": 16, "attack_loss": 1.0174, "lr": 0.03, "accuracy": 0.5252, "fooled_of_clean_correct": 0.4583}
+{"epoch": 17, "attack_loss": 1.0152, "lr": 0.03, "accuracy": 0.5257, "fooled_of_clean_correct": 0.4577}
+{"epoch": 18, "attack_loss": 1.0146, "lr": 0.03, "accuracy": 0.5263, "fooled_of_clean_correct": 0.4571}
+{"epoch": 19, "attack_loss": 1.0145, "lr": 0.03, "accuracy": 0.5197, "fooled_of_clean_correct": 0.4639}
+{"epoch": 20, "attack_loss": 1.0144, "lr": 0.03, "accuracy": 0.5197, "fooled_of_clean_correct": 0.4639}
+Done in 10.5 min. Best val score 0.464; patch saved to /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/adv_patches/untargeted/patch.png
+PATCH_EXIT 0

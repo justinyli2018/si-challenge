@@ -1,0 +1,26 @@
+Fusing layers... 
+Model summary: 95 layers, 11,679,002 parameters, 0 gradients, 30.6 GFLOPs
+Model /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/garbage10_m_aug320/weights/best.pt (320px, classes ['battery', 'biological', 'cardboard', 'clothes', 'glass', 'metal', 'paper', 'plastic', 'shoes', 'trash']); mode=targeted target=trash
+Loaded 8567 train / 1828 val images in 3s
+{"epoch": 1, "attack_loss": 3.1096, "lr": 0.03, "accuracy": 0.7232, "fooled_of_clean_correct": 0.2521, "predicted_target": 0.272}
+{"epoch": 2, "attack_loss": 1.9402, "lr": 0.03, "accuracy": 0.6898, "fooled_of_clean_correct": 0.2868, "predicted_target": 0.3101}
+{"epoch": 3, "attack_loss": 1.7806, "lr": 0.03, "accuracy": 0.6718, "fooled_of_clean_correct": 0.3049, "predicted_target": 0.3294}
+{"epoch": 4, "attack_loss": 1.7072, "lr": 0.03, "accuracy": 0.6581, "fooled_of_clean_correct": 0.3191, "predicted_target": 0.3441}
+{"epoch": 5, "attack_loss": 1.6685, "lr": 0.03, "accuracy": 0.6275, "fooled_of_clean_correct": 0.3509, "predicted_target": 0.3771}
+{"epoch": 6, "attack_loss": 1.6525, "lr": 0.03, "accuracy": 0.6362, "fooled_of_clean_correct": 0.3419, "predicted_target": 0.3663}
+{"epoch": 7, "attack_loss": 1.6261, "lr": 0.03, "accuracy": 0.6176, "fooled_of_clean_correct": 0.3612, "predicted_target": 0.3861}
+{"epoch": 8, "attack_loss": 1.5953, "lr": 0.03, "accuracy": 0.5957, "fooled_of_clean_correct": 0.3839, "predicted_target": 0.4106}
+{"epoch": 9, "attack_loss": 1.5808, "lr": 0.03, "accuracy": 0.6056, "fooled_of_clean_correct": 0.3737, "predicted_target": 0.3992}
+{"epoch": 10, "attack_loss": 1.5643, "lr": 0.03, "accuracy": 0.5914, "fooled_of_clean_correct": 0.3884, "predicted_target": 0.4157}
+{"epoch": 11, "attack_loss": 1.5454, "lr": 0.03, "accuracy": 0.5974, "fooled_of_clean_correct": 0.3822, "predicted_target": 0.4083}
+{"epoch": 12, "attack_loss": 1.5352, "lr": 0.03, "accuracy": 0.5979, "fooled_of_clean_correct": 0.3816, "predicted_target": 0.4077}
+{"epoch": 13, "attack_loss": 1.5267, "lr": 0.03, "accuracy": 0.5952, "fooled_of_clean_correct": 0.3844, "predicted_target": 0.4111}
+{"epoch": 14, "attack_loss": 1.5227, "lr": 0.03, "accuracy": 0.5952, "fooled_of_clean_correct": 0.3844, "predicted_target": 0.4123}
+{"epoch": 15, "attack_loss": 1.5125, "lr": 0.03, "accuracy": 0.5881, "fooled_of_clean_correct": 0.3918, "predicted_target": 0.4191}
+{"epoch": 16, "attack_loss": 1.5063, "lr": 0.03, "accuracy": 0.5903, "fooled_of_clean_correct": 0.3896, "predicted_target": 0.4168}
+{"epoch": 17, "attack_loss": 1.5, "lr": 0.03, "accuracy": 0.587, "fooled_of_clean_correct": 0.393, "predicted_target": 0.4196}
+{"epoch": 18, "attack_loss": 1.4961, "lr": 0.03, "accuracy": 0.587, "fooled_of_clean_correct": 0.3935, "predicted_target": 0.4191}
+{"epoch": 19, "attack_loss": 1.4869, "lr": 0.03, "accuracy": 0.5749, "fooled_of_clean_correct": 0.406, "predicted_target": 0.4338}
+{"epoch": 20, "attack_loss": 1.4795, "lr": 0.03, "accuracy": 0.5771, "fooled_of_clean_correct": 0.4037, "predicted_target": 0.4304}
+Done in 11.1 min. Best val score 0.434; patch saved to /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/adv_patches/to_trash/patch.png
+PATCH_EXIT 0

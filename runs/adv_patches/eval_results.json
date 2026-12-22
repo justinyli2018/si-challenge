@@ -1,0 +1,239 @@
+{
+  "clean_accuracy": 0.9491247534751892,
+  "n_test": 1828,
+  "rows": [
+    {
+      "setting": "digital",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9425601959228516,
+      "fooled_of_clean_correct": 0.009798270650207996,
+      "predicted_target": 0.002271436620503664
+    },
+    {
+      "setting": "digital",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.9425601959228516,
+      "fooled_of_clean_correct": 0.010374640114605427,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "digital",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "untargeted",
+      "accuracy": 0.8703501224517822,
+      "fooled_of_clean_correct": 0.09048991650342941,
+      "predicted_target": 0.001135718310251832
+    },
+    {
+      "setting": "digital",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "to_trash",
+      "accuracy": 0.9223194718360901,
+      "fooled_of_clean_correct": 0.03804034739732742,
+      "predicted_target": 0.02612152136862278
+    },
+    {
+      "setting": "digital",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9398249387741089,
+      "fooled_of_clean_correct": 0.01844380423426628,
+      "predicted_target": 0.001703577465377748
+    },
+    {
+      "setting": "digital",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.942013144493103,
+      "fooled_of_clean_correct": 0.01671469770371914,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "digital",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "untargeted",
+      "accuracy": 0.525711178779602,
+      "fooled_of_clean_correct": 0.45014408230781555,
+      "predicted_target": 0.0
+    },
+    {
+      "setting": "digital",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "to_trash",
+      "accuracy": 0.5804157257080078,
+      "fooled_of_clean_correct": 0.3982709050178528,
+      "predicted_target": 0.4224872291088104
+    },
+    {
+      "setting": "digital",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9119256138801575,
+      "fooled_of_clean_correct": 0.04553314298391342,
+      "predicted_target": 0.003975014202296734
+    },
+    {
+      "setting": "digital",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.9245076775550842,
+      "fooled_of_clean_correct": 0.0357348695397377,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "digital",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "untargeted",
+      "accuracy": 0.2472647726535797,
+      "fooled_of_clean_correct": 0.7435158491134644,
+      "predicted_target": 0.0
+    },
+    {
+      "setting": "digital",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "to_trash",
+      "accuracy": 0.34135666489601135,
+      "fooled_of_clean_correct": 0.649567723274231,
+      "predicted_target": 0.6751845479011536
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9403719902038574,
+      "fooled_of_clean_correct": 0.014409221708774567,
+      "predicted_target": 0.002271436620503664
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.9431072473526001,
+      "fooled_of_clean_correct": 0.012103746645152569,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "untargeted",
+      "accuracy": 0.8747264742851257,
+      "fooled_of_clean_correct": 0.08472622185945511,
+      "predicted_target": 0.001703577465377748
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.2,
+      "area_pct": 4.0,
+      "patch": "to_trash",
+      "accuracy": 0.9294310808181763,
+      "fooled_of_clean_correct": 0.029971182346343994,
+      "predicted_target": 0.028392959386110306
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9310722351074219,
+      "fooled_of_clean_correct": 0.02593659982085228,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.9288840293884277,
+      "fooled_of_clean_correct": 0.028818443417549133,
+      "predicted_target": 0.002839295892044902
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "untargeted",
+      "accuracy": 0.557986855506897,
+      "fooled_of_clean_correct": 0.41613832116127014,
+      "predicted_target": 0.0
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "to_trash",
+      "accuracy": 0.6526257991790771,
+      "fooled_of_clean_correct": 0.3233429491519928,
+      "predicted_target": 0.3515048325061798
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "gray (control)",
+      "accuracy": 0.9053610563278198,
+      "fooled_of_clean_correct": 0.05533141270279884,
+      "predicted_target": 0.002271436620503664
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "random noise (control)",
+      "accuracy": 0.8982494473457336,
+      "fooled_of_clean_correct": 0.06282420456409454,
+      "predicted_target": 0.002271436620503664
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "untargeted",
+      "accuracy": 0.3785558044910431,
+      "fooled_of_clean_correct": 0.6051872968673706,
+      "predicted_target": 0.0
+    },
+    {
+      "setting": "physical-sim",
+      "side": 0.4,
+      "area_pct": 16.0,
+      "patch": "to_trash",
+      "accuracy": 0.44803062081336975,
+      "fooled_of_clean_correct": 0.5377521514892578,
+      "predicted_target": 0.5644519925117493
+    },
+    {
+      "setting": "digital+jpeg90",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "untargeted",
+      "accuracy": 0.49015316367149353,
+      "fooled_of_clean_correct": 0.48760807514190674
+    },
+    {
+      "setting": "digital+jpeg90",
+      "side": 0.3,
+      "area_pct": 9.0,
+      "patch": "to_trash",
+      "accuracy": 0.5235229730606079,
+      "fooled_of_clean_correct": 0.45763689279556274,
+      "predicted_target": 0.48438388109207153
+    }
+  ]
+}

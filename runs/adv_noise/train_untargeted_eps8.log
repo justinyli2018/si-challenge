@@ -1,0 +1,15 @@
+Fusing layers... 
+Model summary: 95 layers, 11,679,002 parameters, 0 gradients, 30.6 GFLOPs
+Model /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/garbage10_m_aug320/weights/best.pt (320px); mode=untargeted target=- eps=8/255
+Loaded 8567 train / 1828 val images in 3s
+{"epoch": 1, "attack_loss": 0.4977, "accuracy": 0.1882, "fooled_of_clean_correct": 0.8058}
+{"epoch": 2, "attack_loss": 0.2372, "accuracy": 0.1575, "fooled_of_clean_correct": 0.8376}
+{"epoch": 3, "attack_loss": 0.1931, "accuracy": 0.1165, "fooled_of_clean_correct": 0.8802}
+{"epoch": 4, "attack_loss": 0.1692, "accuracy": 0.1078, "fooled_of_clean_correct": 0.8898}
+{"epoch": 5, "attack_loss": 0.1568, "accuracy": 0.1067, "fooled_of_clean_correct": 0.8904}
+{"epoch": 6, "attack_loss": 0.1477, "accuracy": 0.099, "fooled_of_clean_correct": 0.8989}
+{"epoch": 7, "attack_loss": 0.1418, "accuracy": 0.0968, "fooled_of_clean_correct": 0.9012}
+{"epoch": 8, "attack_loss": 0.1394, "accuracy": 0.0935, "fooled_of_clean_correct": 0.9046}
+{"epoch": 9, "attack_loss": 0.1366, "accuracy": 0.0935, "fooled_of_clean_correct": 0.9046}
+{"epoch": 10, "attack_loss": 0.1343, "accuracy": 0.093, "fooled_of_clean_correct": 0.9052}
+Done in 4.8 min. Best val score 0.905; noise saved to /media/sheep/7764c10f-2505-48da-82a7-756bd54bfdfc1/Claude/yolov5_garbage_classification/runs/adv_noise/untargeted_eps8/noise.png
